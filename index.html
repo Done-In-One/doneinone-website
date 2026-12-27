@@ -25,7 +25,7 @@
     -webkit-font-smoothing: antialiased;
   }
   .wrap { max-width: 64rem; margin: 0 auto; padding: 0 1.25rem; }
-  header { padding: 1.25rem 0; }
+  header { padding: 1.25rem 0; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
   .lockup { display: inline-flex; align-items: center; gap: 0.65rem; text-decoration: none; }
   .lockup svg { flex: none; display: block; }
   .lockup .name {
@@ -121,6 +121,13 @@
         <span class="tag">Voice note in, quote out.</span>
       </span>
     </a>
+    <nav aria-label="Site" style="display:flex;flex-wrap:wrap;gap:.4rem 1rem">
+      <a href="/" style="color:var(--navy);font-weight:650;text-decoration:none">Home</a>
+      <a href="/onboarding.html" style="color:var(--navy);font-weight:650;text-decoration:none">1-to-1 setup</a>
+      <a href="/faq.html" style="color:var(--navy);font-weight:650;text-decoration:none">FAQ</a>
+      <a href="/support.html" style="color:var(--navy);font-weight:650;text-decoration:none">Support</a>
+      <a href="/partners.html" style="color:var(--navy);font-weight:650;text-decoration:none">Partners</a>
+    </nav>
   </header>
 
   <main>
@@ -224,6 +231,25 @@
       a month free.</p>
     </section>
 
+    <section aria-labelledby="help">
+      <h2 id="help">Want a hand getting started?</h2>
+      <div class="features">
+        <div class="card">
+          <h3>1-to-1 setup &amp; training — £150</h3>
+          <p>We build your account, price list and branding with you on a
+          call, and do your first real quote together. Leave ready to
+          send. <a href="/onboarding.html">See what’s included</a>.</p>
+        </div>
+        <div class="card">
+          <h3>Questions? Talk to a real person</h3>
+          <p>Clients without WhatsApp, VAT, deposits, cancelling — the
+          <a href="/faq.html">FAQ</a> covers the usual ones, and
+          <a href="/support.html">support</a> is an email to a person,
+          not a ticket queue.</p>
+        </div>
+      </div>
+    </section>
+
     <section aria-labelledby="status">
       <h2 id="status">Where we are</h2>
       <div class="card">
@@ -251,6 +277,12 @@
          certificate details Robert sent; registered office copied
          from the Companies House public record for 17638945.
          Meta and Stripe compare this line against the documents. -->
+    <p style="display:flex;flex-wrap:wrap;gap:.4rem 1rem">
+      <a href="/onboarding.html">1-to-1 setup &amp; training</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/support.html">Support &amp; contact</a>
+      <a href="/partners.html">Advertising &amp; partners</a>
+    </p>
     <p>DONE IN ONE LTD, registered in England and Wales, company
     number 17638945. Registered office: 76 Main Road, Longfield,
     England, DA3 7PQ. Contact:
