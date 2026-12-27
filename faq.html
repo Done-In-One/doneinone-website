@@ -13,7 +13,12 @@
   .lockup{display:inline-flex;align-items:center;gap:.65rem;text-decoration:none}.lockup svg{flex:none;display:block}
   .lockup .name{font-size:1.55rem;font-weight:800;letter-spacing:-.02em;color:var(--navy);line-height:1}
   .lockup .tag{display:block;margin-top:.3rem;font-size:.9rem;color:var(--dim)}
-  nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem}nav a{color:var(--navy);font-weight:650;text-decoration:none}nav a:hover{color:var(--cyan-dark)}
+  nav{display:flex;flex-wrap:wrap;gap:.45rem;justify-content:flex-end}
+  nav a{display:inline-flex;align-items:center;justify-content:center;min-height:2.65rem;padding:.58rem .95rem;border:1px solid var(--line);border-radius:999px;background:var(--card);box-shadow:0 .2rem .65rem rgba(11,34,57,.07);color:var(--navy);font-weight:700;line-height:1;text-decoration:none;transition:background .15s ease,border-color .15s ease,color .15s ease,transform .15s ease}
+  nav a:hover{background:#dff3f9;border-color:var(--cyan);color:var(--cyan-dark);transform:translateY(-1px)}
+  nav a:focus-visible{outline:3px solid rgba(0,169,206,.35);outline-offset:2px}
+  nav a[aria-current="page"]{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 .35rem .85rem rgba(11,34,57,.18)}
+  @media(max-width:43.99rem){header{align-items:flex-start}nav{width:100%;justify-content:flex-start}nav a{flex:1 1 auto;padding:.62rem .8rem;font-size:.95rem}}
   main{padding-bottom:3rem}.hero{padding:2.25rem 0 1.5rem;max-width:44rem}
   .status{display:inline-block;padding:.3rem .7rem;border-radius:999px;background:#dff3f9;color:var(--cyan-dark);font-size:.85rem;font-weight:700}
   h1{font-size:clamp(2.2rem,8vw,3.4rem);line-height:1.05;letter-spacing:-.03em;color:var(--navy);margin:1rem 0}h1 .accent{color:var(--cyan-dark)}
@@ -35,7 +40,7 @@
 </head>
 <body>
 <div class="wrap">
-<header><a class="lockup" href="/" aria-label="Done in One — home"><svg width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="Done in One"><rect x="4" y="8" width="48" height="48" rx="11" fill="#0b2239"/><rect x="11" y="15" width="34" height="34" rx="7" fill="#00a9ce"/><polygon points="35,15 28,15 20,22 22,27 28,27 28,40 35,33" fill="#0b2239"/><polygon points="8.8,42.2 24,57.4 62.2,20.2 53.8,11.8 24,40.6 17.2,33.8" fill="#eef3f6"/><polygon points="10,41 24,55 61,19 55,13 24,43 16,35" fill="#00a9ce"/></svg><span><span class="name">Done in One</span><span class="tag">Voice note in, quote out.</span></span></a><nav aria-label="Site"><a href="/">Home</a><a href="/onboarding.html">1-to-1 setup</a><a href="/faq.html">FAQ</a><a href="/support.html">Support</a><a href="/partners.html">Partners</a></nav></header>
+<header><a class="lockup" href="/" aria-label="Done in One — home"><svg width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="Done in One"><rect x="4" y="8" width="48" height="48" rx="11" fill="#0b2239"/><rect x="11" y="15" width="34" height="34" rx="7" fill="#00a9ce"/><polygon points="35,15 28,15 20,22 22,27 28,27 28,40 35,33" fill="#0b2239"/><polygon points="8.8,42.2 24,57.4 62.2,20.2 53.8,11.8 24,40.6 17.2,33.8" fill="#eef3f6"/><polygon points="10,41 24,55 61,19 55,13 24,43 16,35" fill="#00a9ce"/></svg><span><span class="name">Done in One</span><span class="tag">Voice note in, quote out.</span></span></a><nav aria-label="Site"><a href="/">Home</a><a href="/onboarding.html">1-to-1 setup</a><a href="/faq.html" aria-current="page">FAQ</a><a href="/support.html">Support</a><a href="/partners.html">Partners</a></nav></header>
 <main>
 <div class="hero"><span class="status">In testing with tradespeople</span>
 <h1>Questions, <span class="accent">answered</span>.</h1>
@@ -55,7 +60,7 @@
 </main>
 <footer><span class="lockup"><svg width="34" height="34" viewBox="0 0 64 64" role="img" aria-label="Done in One"><rect x="4" y="8" width="48" height="48" rx="11" fill="#0b2239"/><rect x="11" y="15" width="34" height="34" rx="7" fill="#00a9ce"/><polygon points="35,15 28,15 20,22 22,27 28,27 28,40 35,33" fill="#0b2239"/><polygon points="8.8,42.2 24,57.4 62.2,20.2 53.8,11.8 24,40.6 17.2,33.8" fill="#eef3f6"/><polygon points="10,41 24,55 61,19 55,13 24,43 16,35" fill="#00a9ce"/></svg><span class="name">Done in One</span></span>
 <div class="footlinks"><a href="/">Home</a><a href="/onboarding.html">1-to-1 setup &amp; training</a><a href="/faq.html">FAQ</a><a href="/support.html">Support &amp; contact</a><a href="/partners.html">Advertising &amp; partners</a></div>
-<p>DONE IN ONE LTD, registered in England and Wales, company number 17638945. Registered office: 76 Main Road, Longfield, England, DA3 7PQ. Contact: <a href="mailto:admin@doneinone.co.uk">admin@doneinone.co.uk</a></p></footer>
+<p>DONE IN ONE LTD, registered in England and Wales, company number 17638945. Registered office: 76 Main Road, Longfield, England, DA3 7PQ. Contact: <a href="mailto:admin@doneinone.co.uk">admin@doneinone.co.uk</a> · <a href="https://wa.me/447448450532">WhatsApp</a></p></footer>
 </div>
 </body>
 </html>

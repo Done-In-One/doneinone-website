@@ -33,6 +33,23 @@
     color: var(--navy); line-height: 1;
   }
   .lockup .tag { display: block; margin-top: 0.3rem; font-size: 0.9rem; color: var(--dim); }
+  nav { display: flex; flex-wrap: wrap; gap: 0.45rem; justify-content: flex-end; }
+  nav a {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 2.65rem; padding: 0.58rem 0.95rem;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: var(--card); box-shadow: 0 0.2rem 0.65rem rgba(11, 34, 57, 0.07);
+    color: var(--navy); font-weight: 700; line-height: 1; text-decoration: none;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  }
+  nav a:hover { background: #dff3f9; border-color: var(--cyan); color: var(--cyan-dark); transform: translateY(-1px); }
+  nav a:focus-visible { outline: 3px solid rgba(0, 169, 206, 0.35); outline-offset: 2px; }
+  nav a[aria-current="page"] { background: var(--navy); border-color: var(--navy); color: #fff; box-shadow: 0 0.35rem 0.85rem rgba(11, 34, 57, 0.18); }
+  @media (max-width: 43.99rem) {
+    header { align-items: flex-start; }
+    nav { width: 100%; justify-content: flex-start; }
+    nav a { flex: 1 1 auto; padding: 0.62rem 0.8rem; font-size: 0.95rem; }
+  }
   main { padding-bottom: 3rem; }
   .hero { padding: 2.25rem 0 1.5rem; max-width: 42rem; }
   .status {
@@ -121,12 +138,12 @@
         <span class="tag">Voice note in, quote out.</span>
       </span>
     </a>
-    <nav aria-label="Site" style="display:flex;flex-wrap:wrap;gap:.4rem 1rem">
-      <a href="/" style="color:var(--navy);font-weight:650;text-decoration:none">Home</a>
-      <a href="/onboarding.html" style="color:var(--navy);font-weight:650;text-decoration:none">1-to-1 setup</a>
-      <a href="/faq.html" style="color:var(--navy);font-weight:650;text-decoration:none">FAQ</a>
-      <a href="/support.html" style="color:var(--navy);font-weight:650;text-decoration:none">Support</a>
-      <a href="/partners.html" style="color:var(--navy);font-weight:650;text-decoration:none">Partners</a>
+    <nav aria-label="Site">
+      <a href="/" aria-current="page">Home</a>
+      <a href="/onboarding.html">1-to-1 setup</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/support.html">Support</a>
+      <a href="/partners.html">Partners</a>
     </nav>
   </header>
 
@@ -286,7 +303,7 @@
     <p>DONE IN ONE LTD, registered in England and Wales, company
     number 17638945. Registered office: 76 Main Road, Longfield,
     England, DA3 7PQ. Contact:
-    <a href="mailto:admin@doneinone.co.uk">admin@doneinone.co.uk</a></p>
+    <a href="mailto:admin@doneinone.co.uk">admin@doneinone.co.uk</a> · <a href="https://wa.me/447448450532">WhatsApp</a></p>
   </footer>
 </div>
 </body>
